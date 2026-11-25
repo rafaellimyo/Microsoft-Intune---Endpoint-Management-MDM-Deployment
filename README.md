@@ -1,10 +1,11 @@
-# Microsoft-Intune---Endpoint-Management-MDM-Deployment# 
+# Microsoft-Intune-Endpoint-Management-MDM-Deployment # 
 
 <h1 align="center">
 
 <h1 align="center">
 
-<img width="760" height="431" alt="13-132814_active-directory-logo-hd-png-download" src="https://github.com/user-attachments/assets/1dfbc9c3-1d0e-436c-9908-2786f2b970b8" />
+<img 
+ />
 
 
 </h1>
@@ -13,12 +14,11 @@
 This tutorial outlines the demostration of giving admin permissions and password configurations through Active Directory
 
 # Environments and Technologies Used
-- Active Directory Domain Services
-- Microsoft Azure (Virtual Machines/Compute)
-- Remote Desktop
-- Windows 10 Professional x64 22H2 (Client)
-- Windows Server 2022 Datacenter: Azure Edition (Domain Controller)
-- Windows Powershell
+- Windows 11 laptop
+- IOS Tablet
+- Micosoft Intune
+- Microsoft 365
+- Intune Admin Center, Microsoft 365 Admin Center 
 
 # Installing Active Directory through Server Manager
 1. Open the domain controller and click the bottom left corner of the screen of the windows icon
