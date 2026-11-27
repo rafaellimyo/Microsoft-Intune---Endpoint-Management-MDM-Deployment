@@ -49,21 +49,31 @@ You can verify that the account was enrolled into Entra in 'Devices'
 </h1>
 
 # 02 Profile Configuration 
-1. Click the windows icon and find the 'Windows Administrative Tools,' click the dropdown and find 'Active Directory Users and Computers'
-<img width="2163" height="1299" alt="Screenshot 2025-10-29 084151" src="https://github.com/user-attachments/assets/af52b478-9522-440e-b044-d3ee83b591ee" />
+Starting the profile configuration
+<img width="1182" height="498" alt="Screenshot 2026-11-26 at 10 11 40 PM" src="https://github.com/user-attachments/assets/207047ad-a128-4698-8ef9-22f4c6a2f145" />
 
+<img width="834" height="485" alt="Screenshot 2026-11-26 at 10 12 18 PM" src="https://github.com/user-attachments/assets/d7f53f6b-08af-4870-9f0f-a436819a36bb" />
 
+Allowing personalization to the PCS such as security and applications  
 
-4. Create the user with the following:
+<img width="817" height="687" alt="Screenshot 2026-11-26 at 10 15 34 PM" src="https://github.com/user-attachments/assets/a1ef5974-1174-4a51-a823-2bd0665896b5" />
 
-   - First name
-   - Last name
-   - User logon name (this is important to remember because you need to relogin with this credential for admin permissions)
+Adding any necessary scope tags
 
-   <img width="1929" height="1226" alt="Screenshot 2025-10-22 112754" src="https://github.com/user-attachments/assets/16bcf6b1-8961-4ff7-83f7-62518b463eaa" />
+<img width="807" height="400" alt="Screenshot 2026-11-26 at 10 16 16 PM" src="https://github.com/user-attachments/assets/89fc899f-db43-49e0-bdac-5e7b3dc5b1bf" />
 
-   - Password
-   - Confirm Password
+Selecting who or which device these configurations apply to 
+
+<img width="1160" height="484" alt="Screenshot 2026-11-26 at 10 16 36 PM" src="https://github.com/user-attachments/assets/f7ebbd34-e170-49f9-97e2-acdc4d03c945" />
+
+Finalization of what configurations were applied to the profile
+
+<img width="739" height="698" alt="Screenshot 2026-11-26 at 10 16 55 PM" src="https://github.com/user-attachments/assets/6b39e33a-1d8c-41e2-ad7d-b863a6db886f" />
+
+The applied configuration to the profile
+
+<img width="965" height="298" alt="Screenshot 2026-11-26 at 10 17 26 PM" src="https://github.com/user-attachments/assets/0bd7778a-7919-429d-8ae4-09c0cb9370e5" />
+
 
 # 03 Compliance Policies
 Starting a compliance policy
@@ -86,22 +96,14 @@ Brief summary of the selected policies
 
 <img width="807" height="692" alt="Screenshot 2026-11-26 at 9 50 00 PM" src="https://github.com/user-attachments/assets/ee8b4109-5f5e-4941-af5f-532aa296f094" />
 
+Finalization of the applied compliant policy
 
-Finally look at the finalized applied compliant policy
 <img width="1121" height="514" alt="Screenshot 2026-11-26 at 9 50 53 PM" src="https://github.com/user-attachments/assets/8499ec62-3aa3-4a60-8477-94f86cd98157" />
-
-
 
 
 # 05 Endpoint Security 
 1. On your domain controller, click the windows icon -> `Run` and type in 'gpmc.msc'
 
-
-   
-   <img width="1596" height="1080" alt="Screenshot 2025-10-22 121710" src="https://github.com/user-attachments/assets/f211ec56-a5e6-45d4-9a63-fc60758b3715" />
-`Computer Configuration` > `Policies` > `Window Settings` > `Security Settings` > `Account Policies` > `Account Lockout Policy`
-
-   <img width="1934" height="1264" alt="Screenshot 2025-10-22 122016" src="https://github.com/user-attachments/assets/ec83ef43-57c7-4f45-8167-6b55d81265b5" />
 
 # 06 Troubleshooting
 1. 
