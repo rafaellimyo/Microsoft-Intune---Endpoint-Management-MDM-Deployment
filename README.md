@@ -4,7 +4,7 @@
 
 <h1 align="center">
 
-<img width="600" height="300" alt="Microsoft-intune svg" src="https://github.com/user-attachments/assets/f2272981-e06b-44a6-b3d2-d0a8d7770579" 
+<img width="500" height="300" alt="Microsoft-intune svg" src="https://github.com/user-attachments/assets/f2272981-e06b-44a6-b3d2-d0a8d7770579" 
 />
 
 
@@ -20,7 +20,8 @@ This tutorial outlines the demostration of giving admin permissions and password
 - Microsoft 365
 - Intune Admin Center, Microsoft 365 Admin Center
 
-# KEY Concepts
+# KEY Concepts 
+
 -01 Device Enrollment
 -02 Profile Configurations
 -03 Compliance Policies
@@ -30,6 +31,9 @@ This tutorial outlines the demostration of giving admin permissions and password
 
 # 01 Device Enrollment
 1. Open the domain controller and click the bottom left corner of the screen 
+
+<img width="1082" height="449" alt="Screenshot 2026-11-26 at 8 17 09 PM" src="https://github.com/user-attachments/assets/386e7750-2de9-454a-9dbf-20d15e5cb69e" />
+
 
 </h1>
 
