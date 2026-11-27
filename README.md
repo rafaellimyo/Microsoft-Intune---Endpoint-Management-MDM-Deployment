@@ -100,6 +100,32 @@ Finalization of the applied compliant policy
 
 <img width="1121" height="514" alt="Screenshot 2026-11-26 at 9 50 53 PM" src="https://github.com/user-attachments/assets/8499ec62-3aa3-4a60-8477-94f86cd98157" />
 
+# 04 Application Deployment
+Deploying an application 
+
+<img width="1134" height="394" alt="Screenshot 2026-11-26 at 10 47 46 PM" src="https://github.com/user-attachments/assets/bc3c2b74-e46f-43dd-a79a-f7af5fe867da" />
+<img width="784" height="381" alt="Screenshot 2026-11-26 at 10 48 23 PM" src="https://github.com/user-attachments/assets/595f8240-83ca-41f6-a156-3571e968812a" />
+
+Adding the application
+
+<img width="853" height="640" alt="Screenshot 2026-11-26 at 10 49 07 PM" src="https://github.com/user-attachments/assets/150cca39-6d11-4179-bfdc-363c84dab9d1" />
+
+Specifying the version and functionality of the application 
+
+<img width="805" height="402" alt="Screenshot 2026-11-26 at 10 49 28 PM" src="https://github.com/user-attachments/assets/f5ac980a-1615-459a-83f6-41550817d122" />
+
+Adding any assignments to who or which devices gets the following application
+
+<img width="1027" height="664" alt="Screenshot 2026-11-26 at 10 49 47 PM" src="https://github.com/user-attachments/assets/b0c29817-9f4f-4166-a7e9-c30eaa0286fa" />
+
+Finalization of the application 
+
+<img width="746" height="676" alt="Screenshot 2026-11-26 at 10 50 01 PM" src="https://github.com/user-attachments/assets/868b0a73-8664-4e26-889f-ee4075434c05" />
+
+The added application to Intune
+
+<img width="1079" height="342" alt="Screenshot 2026-11-26 at 10 50 37 PM" src="https://github.com/user-attachments/assets/8ec1d04c-368c-4239-9973-bea99ef19a77" />
+
 
 # 05 Endpoint Security 
 Creating a security policy 
