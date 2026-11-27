@@ -66,6 +66,29 @@ You can verify that the account was enrolled into Entra in 'Devices'
    - Confirm Password
 
 # 03 Compliance Policies
+Starting a compliance policy
+
+<img width="844" height="445" alt="Screenshot 2026-11-26 at 9 42 53 PM" src="https://github.com/user-attachments/assets/4714bd42-d062-4371-b53b-796f72ebbdfd" />
+
+Detailed Policies and Restrictions for the managed device
+
+<img width="773" height="700" alt="Screenshot 2026-11-26 at 9 46 13 PM" src="https://github.com/user-attachments/assets/c82888ea-fbe0-4829-a981-67bfb77c3b5f" />
+
+What happens to a device if it is non compliant
+
+<img width="813" height="413" alt="Screenshot 2026-11-26 at 9 48 23 PM" src="https://github.com/user-attachments/assets/023be5f2-35d3-4e74-a1aa-c464fcf23197" />
+
+Who or which devices will these policies be applied for
+
+<img width="1148" height="515" alt="Screenshot 2026-11-26 at 9 49 34 PM" src="https://github.com/user-attachments/assets/379d9d34-0bf2-459a-accc-f3f269de9065" />
+
+Brief summary of the selected policies
+
+<img width="807" height="692" alt="Screenshot 2026-11-26 at 9 50 00 PM" src="https://github.com/user-attachments/assets/ee8b4109-5f5e-4941-af5f-532aa296f094" />
+
+
+Finally look at the finalized applied compliant policy
+<img width="1121" height="514" alt="Screenshot 2026-11-26 at 9 50 53 PM" src="https://github.com/user-attachments/assets/8499ec62-3aa3-4a60-8477-94f86cd98157" />
 
 
 
