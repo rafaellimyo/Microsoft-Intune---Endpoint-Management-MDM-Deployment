@@ -30,9 +30,17 @@ This tutorial outlines the demostration of giving admin permissions and password
 -06 Troubleshooting
 
 # 01 Device Enrollment
-1. Open the domain controller and click the bottom left corner of the screen 
+In the example below, we are enrolling Togi's Windows PC to Intune and Entra
 
 <img width="1082" height="449" alt="Screenshot 2026-11-26 at 8 17 09 PM" src="https://github.com/user-attachments/assets/386e7750-2de9-454a-9dbf-20d15e5cb69e" />
+
+- Go to bottom where it has the window icon or it says "Start"
+- Click on your profile name and select 'Manage my account'
+- Scroll down and click where it says 'Access work or school'
+- Find where it says 'Add a work or school account' and click 'Connect'
+
+<img width="796" height="581" alt="Screenshot 2026-11-26 at 8 36 41 PM" src="https://github.com/user-attachments/assets/fef80c10-59c2-4aab-8dfa-05b322536364" />
+
 
 
 </h1>
