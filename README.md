@@ -65,11 +65,10 @@ You can verify that the account was enrolled into Entra in 'Devices'
    - Password
    - Confirm Password
 
-# 03 Application Deployment 
+# 03 Compliance Policies
 
-<img width="2054" height="1383" alt="Screenshot 2025-10-22 115615" src="https://github.com/user-attachments/assets/96bce930-68a1-440f-a35d-7e4156d11e5a" />
 
-Once generated we will be using 'bat.fimo' as an example to configure their password settings
+
 
 # 05 Endpoint Security 
 1. On your domain controller, click the windows icon -> `Run` and type in 'gpmc.msc'
