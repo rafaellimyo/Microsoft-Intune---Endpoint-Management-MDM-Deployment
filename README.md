@@ -41,6 +41,9 @@ In the example below, we are enrolling Togi's Windows PC to Intune and Entra
 
 <img width="796" height="581" alt="Screenshot 2026-11-26 at 8 36 41 PM" src="https://github.com/user-attachments/assets/fef80c10-59c2-4aab-8dfa-05b322536364" />
 
+You can verify that the account was enrolled into Entra in 'Devices'
+
+<img width="1156" height="398" alt="Screenshot 2026-11-26 at 8 42 27 PM" src="https://github.com/user-attachments/assets/06894844-fb58-4b9a-986d-7a8ffeba1cce" />
 
 
 </h1>
