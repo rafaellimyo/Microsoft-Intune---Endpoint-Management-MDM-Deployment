@@ -102,7 +102,27 @@ Finalization of the applied compliant policy
 
 
 # 05 Endpoint Security 
-1. On your domain controller, click the windows icon -> `Run` and type in 'gpmc.msc'
+Creating a security policy 
+
+<img width="1203" height="624" alt="Screenshot 2026-11-26 at 10 32 59 PM" src="https://github.com/user-attachments/assets/fb6c0214-b416-46dd-9ddd-e6f56b3f9a23" />
+<img width="1232" height="414" alt="Screenshot 2026-11-26 at 10 33 50 PM" src="https://github.com/user-attachments/assets/405189c2-1b99-4efb-912f-52cee3299ab1" />
+<img width="881" height="384" alt="Screenshot 2026-11-26 at 10 34 23 PM" 
+src="https://github.com/user-attachments/assets/3ce93295-b312-4900-960b-5a47ffba0f72" />
+
+Allowing or blocking certain actions to safeguard the pc 
+
+<img width="810" height="669" alt="Screenshot 2026-11-26 at 10 35 11 PM" src="https://github.com/user-attachments/assets/2a28d606-c323-4c0b-8433-99b1a90af010" />
+
+Adding scope tags to the policy
+
+<img width="789" height="452" alt="Screenshot 2026-11-26 at 10 35 19 PM" src="https://github.com/user-attachments/assets/ea0350ed-b6b0-4997-8087-a79ddf5a4005" />
+
+Assigning the policy to who or which device the security endpoints will be applied to
+<img width="1076" height="449" alt="Screenshot 2026-11-26 at 10 35 47 PM" src="https://github.com/user-attachments/assets/73929c33-27d9-4714-a77b-406e5731eafb" />
+
+Finalization of the security policy that has been applied
+
+<img width="1227" height="613" alt="Screenshot 2026-11-26 at 10 36 16 PM" src="https://github.com/user-attachments/assets/23aa6c74-2a3a-4776-9f4a-b2d29978fc55" />
 
 
 # 06 Troubleshooting
