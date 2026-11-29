@@ -15,19 +15,16 @@ This tutorial outlines the demostration of giving admin permissions and password
 
 # Environments and Technologies Used
 - Windows 11 laptop
-- IOS Tablet
 - Micosoft Intune
 - Microsoft 365
 - Intune Admin Center, Microsoft 365 Admin Center
 
 # KEY Concepts 
-
--01 Device Enrollment
--02 Profile Configurations
--03 Compliance Policies
--04 Application Deployment
--05 Endpoint Security
--06 Troubleshooting
+- 01 Device Enrollment
+- 02 Profile Configurations
+- 03 Compliance Policies
+- 04 Application Deployment
+- 05 Endpoint Security
 
 # 01 Device Enrollment
 In the example below, we are enrolling Togi's Windows PC to Intune and Entra
@@ -149,7 +146,3 @@ Assigning the policy to who or which device the security endpoints will be appli
 Finalization of the security policy that has been applied
 
 <img width="1227" height="613" alt="Screenshot 2026-11-26 at 10 36 16 PM" src="https://github.com/user-attachments/assets/23aa6c74-2a3a-4776-9f4a-b2d29978fc55" />
-
-
-# 06 Troubleshooting
-1. 
