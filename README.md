@@ -15,9 +15,9 @@ This tutorial outlines the demostration of giving admin permissions and password
 
 # Environments and Technologies Used
 - Windows 11 laptop
-- Micosoft Intune
-- Microsoft 365
-- Intune Admin Center, Microsoft 365 Admin Center
+- Micosoft 365
+- Microsoft Intune
+- Microsoft Entra
 
 # KEY Concepts 
 - 01 Device Enrollment
